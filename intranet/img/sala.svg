@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="pared" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3e7d5"/><stop offset="1" stop-color="#e2cfb3"/>
+    </linearGradient>
+    <linearGradient id="piso" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a7764c"/><stop offset="1" stop-color="#6e4a2e"/>
+    </linearGradient>
+    <linearGradient id="sofa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b5e3c"/><stop offset="1" stop-color="#5a3e2b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="290" fill="url(#pared)"/>
+  <rect y="290" width="600" height="110" fill="url(#piso)"/>
+  <g stroke="#5a3e2b" stroke-opacity=".25" stroke-width="2">
+    <line x1="0" y1="320" x2="600" y2="320"/><line x1="0" y1="355" x2="600" y2="355"/>
+    <line x1="120" y1="290" x2="120" y2="320"/><line x1="300" y1="290" x2="300" y2="320"/>
+    <line x1="480" y1="290" x2="480" y2="320"/><line x1="210" y1="320" x2="210" y2="355"/>
+    <line x1="400" y1="320" x2="400" y2="355"/>
+  </g>
+  <!-- ventana -->
+  <rect x="400" y="50" width="140" height="120" rx="6" fill="#c8dbe6" stroke="#8b5e3c" stroke-width="8"/>
+  <line x1="470" y1="50" x2="470" y2="170" stroke="#8b5e3c" stroke-width="6"/>
+  <line x1="400" y1="110" x2="540" y2="110" stroke="#8b5e3c" stroke-width="6"/>
+  <!-- cuadro -->
+  <rect x="90" y="60" width="150" height="90" rx="4" fill="#c9a227"/>
+  <rect x="100" y="70" width="130" height="70" fill="#6b8e4e"/>
+  <path d="M100 140 L150 95 L185 125 L205 105 L230 140 Z" fill="#4a6b35"/>
+  <circle cx="200" cy="88" r="10" fill="#f3e7d5"/>
+  <!-- sofa -->
+  <rect x="60" y="200" width="300" height="70" rx="20" fill="url(#sofa)"/>
+  <rect x="40" y="215" width="50" height="80" rx="18" fill="#6e4a2e"/>
+  <rect x="330" y="215" width="50" height="80" rx="18" fill="#6e4a2e"/>
+  <rect x="85" y="245" width="250" height="40" rx="12" fill="#9b6b43"/>
+  <rect x="95" y="215" width="70" height="40" rx="10" fill="#c9a227" opacity=".9"/>
+  <rect x="250" y="215" width="70" height="40" rx="10" fill="#e3c15a" opacity=".9"/>
+  <rect x="60" y="292" width="10" height="16" fill="#3d2a1c"/><rect x="350" y="292" width="10" height="16" fill="#3d2a1c"/>
+  <!-- mesa -->
+  <rect x="400" y="250" width="150" height="14" rx="5" fill="#5a3e2b"/>
+  <rect x="412" y="262" width="10" height="45" fill="#3d2a1c"/><rect x="528" y="262" width="10" height="45" fill="#3d2a1c"/>
+  <!-- lampara y planta -->
+  <rect x="455" y="215" width="8" height="35" fill="#3d2a1c"/>
+  <path d="M440 215 L478 215 L468 185 L450 185 Z" fill="#e3c15a"/>
+  <rect x="500" y="225" width="30" height="25" rx="4" fill="#c86b3c"/>
+  <circle cx="507" cy="215" r="12" fill="#6b8e4e"/><circle cx="523" cy="210" r="13" fill="#4a6b35"/><circle cx="515" cy="200" r="11" fill="#6b8e4e"/>
+</svg>
